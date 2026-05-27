@@ -1,0 +1,21 @@
+packages:
+  "react-markdown": "Render markdown in AI chat responses"
+  "framer-motion": "Smooth page transitions and interactions"
+  "date-fns": "Formatting dates in chat and lists"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod resolvers for react-hook-form"
+  "zod": "Schema validation"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/fitness-coach/public/images/hero-bg.png"
+    description: "Dark, gritty, high-contrast gym environment with neon orange lighting accents, cinematic fitness photography"
+    aspect_ratio: "16:9"
+  - path: "artifacts/fitness-coach/public/images/empty-chat.png"
+    description: "Abstract 3D rendering of a sleek glowing kettlebell on a dark slate background, neon orange highlights"
+    aspect_ratio: "1:1"
+
+notes:
+  - Using generated API hooks from @workspace/api-client-react
+  - Implementing custom fetch handling for the SSE chat stream endpoint
